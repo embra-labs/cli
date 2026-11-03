@@ -1,16 +1,14 @@
 # Embra CLI
 
-The command-line client for [Embra](https://embra.cloud/), app and PostgreSQL hosting being built for developers and small teams in Vietnam. The intended workflow covers building, deploying, and following your app, with database review and recovery preparation.
+The command-line client for [Embra](https://embra.cloud/), app and PostgreSQL hosting for developers and small teams in Vietnam. The intended workflow covers building, deploying, and following your app, with database review and recovery preparation.
 
-**Status: in development.** This repository is reserved for the public CLI. There is no public release or supported installation command yet.
+**Status: in development.** The CLI and an MCP server (`embra mcp`) are coming to a public release soon. Embra itself has been in **paid beta since 25 October 2026**: deploy from GitHub through the dashboard. See [embra.cloud](https://embra.cloud/), [pricing](https://embra.cloud/bang-gia/) and [docs](https://docs.embra.cloud/).
 
-Embra is **preparing closed alpha with manual onboarding by invitation**. Visit the website to review the [current product scope](https://embra.cloud/#trang-thai) or [join the alpha waitlist](https://embra.cloud/#join).
-
-New to Embra? [Start here (Tiếng Việt)](https://github.com/embra-labs/.github/blob/main/docs/start-here.md) for the current scope, alpha signup, and what happens next.
+New to Embra? [Start here (Tiếng Việt)](https://github.com/embra-labs/.github/blob/main/docs/start-here.md) for the current scope and how to get started.
 
 ### Roadmap and what you can try
 
-M1 builds the CLI, prebuilt container-image deployment, Postgres, and migration foundations. M2 continues the build, deploy, review, and recovery flow illustrated on the website. Supported capabilities will be confirmed in the invitation.
+M1 builds the CLI, prebuilt container-image deployment, Postgres, and migration foundations. M2 continues the build, deploy, review, and recovery flow illustrated on the website.
 
 Today you can run the separate [backfill-demo](https://github.com/embra-labs/backfill-demo) with Docker Compose, or read the [engineering report](https://embra.cloud/engineering/backfill-8m/). This 1,000-row teaching fixture is not an installable Embra CLI or a reproduction of the larger benchmark.
 
