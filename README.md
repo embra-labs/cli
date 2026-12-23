@@ -1,19 +1,35 @@
 # Embra CLI
 
-The command-line client for [Embra](https://embra.cloud/), app and PostgreSQL hosting for developers and small teams in Vietnam. The intended workflow covers building, deploying, and following your app, with database review and recovery preparation.
+The command-line client for [Embra](https://embra.cloud/en/), app and PostgreSQL hosting for developers and small teams in Vietnam. This repository holds the README; signed releases are in [cli-releases](https://github.com/embra-labs/cli-releases/releases).
 
-**Status: in development.** The CLI and an MCP server (`embra mcp`) are coming to a public release soon. Embra itself has been in **paid beta since 25 October 2026**: deploy from GitHub through the dashboard. See [embra.cloud](https://embra.cloud/), [pricing](https://embra.cloud/bang-gia/) and [docs](https://docs.embra.cloud/).
+## Install
 
-New to Embra? [Start here (Tiếng Việt)](https://github.com/embra-labs/.github/blob/main/docs/start-here.md) for the current scope and how to get started.
+Linux and macOS, amd64 and arm64:
 
-### Roadmap and what you can try
+```bash
+curl -fsSL https://console.embra.cloud/install.sh | sh
+```
 
-M1 builds the CLI, prebuilt container-image deployment, Postgres, and migration foundations. M2 continues the build, deploy, review, and recovery flow illustrated on the website.
+The script installs `embra` into `~/.local/bin` without sudo. It always checks the sha256 of the download, and also checks the minisign signature when minisign is installed. See [Install the CLI](https://docs.embra.cloud/en/cli/cai-dat/) for the public key, options and uninstall steps.
 
-Today you can run the separate [backfill-demo](https://github.com/embra-labs/backfill-demo) with Docker Compose, or read the [engineering report](https://embra.cloud/engineering/backfill-8m/). This 1,000-row teaching fixture is not an installable Embra CLI or a reproduction of the larger benchmark.
+## First deploy
 
-Joining the waitlist and confirming your email do not grant immediate access. The opening date is not set. Before a trial starts, Embra will confirm supported features, limits, costs, access instructions, and how to retrieve your data.
+```bash
+embra login   # opens the browser to approve
+embra up      # deploy the current directory to the dev environment
+```
 
-Installation instructions, usage examples, and release notes will be added here when the CLI is available.
+You need an Embra account: sign in to the [console](https://console.embra.cloud/) with a GitHub account at least 30 days old to get a free 14-day trial. Production waits for an Owner or Admin to approve by default.
 
-Questions about alpha access? Contact [hello@embra.cloud](mailto:hello@embra.cloud).
+## AI agents
+
+`embra mcp` runs an MCP server so agents such as Claude Code can build and propose deploys. See [MCP](https://docs.embra.cloud/en/huong-dan/mcp/).
+
+## Links
+
+- [Commands](https://docs.embra.cloud/en/cli/lenh/)
+- [Exit codes and JSON](https://docs.embra.cloud/en/cli/exit-code-va-json/)
+- [Pricing](https://embra.cloud/en/pricing/)
+- [Tiếng Việt](https://docs.embra.cloud/cli/cai-dat/)
+
+Questions: [hello@embra.cloud](mailto:hello@embra.cloud).
